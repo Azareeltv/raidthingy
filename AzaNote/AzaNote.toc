@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: AzaNote
+## Notes: Shared raid note window, visible in combat.
+## Version: 0.1
+## SavedVariables: AzaNoteDB
+
+AzaNote.lua
